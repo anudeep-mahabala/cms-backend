@@ -17,8 +17,9 @@ const admin = new Schema({
 
 const course = new Schema({
   title: String,
-  duration: String,
   description: String,
+  duration: String,
+  price: Number,
   adminId: ObjectId,
 });
 
